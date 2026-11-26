@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /learn/
+Sitemap: https://her-o-app.github.io/sitemap.xml
